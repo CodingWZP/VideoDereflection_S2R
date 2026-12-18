@@ -125,6 +125,14 @@ button {
   max-width: 1080px;
 }
 
+.paper-venue {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: clamp(20px, 2.4vw, 26px);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
 .paper-hero h1 {
   max-width: 1020px;
   margin: 0 auto 24px;
