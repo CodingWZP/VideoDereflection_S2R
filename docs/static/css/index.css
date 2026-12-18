@@ -534,7 +534,7 @@ tbody tr:last-child td {
 }
 
 .citation-container {
-  max-width: 900px;
+  max-width: 960px;
 }
 
 .view-counter {
@@ -554,7 +554,7 @@ tbody tr:last-child td {
   font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   font-size: 12px;
   line-height: 1.65;
-  white-space: pre-wrap;
+  white-space: pre;
 }
 
 footer {
